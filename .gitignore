@@ -1,0 +1,6 @@
+# Local editor and tool files
+.idea/
+.venv/
+.claude/
+main.py
+.DS_Store
